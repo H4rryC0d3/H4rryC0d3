@@ -22,7 +22,7 @@
 
 ## ✨ Typing Animation
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=4000&pause=1000&color=4A90E2&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Harsh+Padiyar;Full+Stack+Developer;React+%7C+Node+%7C+MongoDB)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=4000&pause=1000&color=4A90E2&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Harsh+Padiyar;Full+Stack+Developer;MongoDB+%7C+Express+%7C+ReactJS+%7C+NodJS)](https://git.io/typing-svg)
 
 ---
 
