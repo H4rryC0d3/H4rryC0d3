@@ -1,122 +1,146 @@
-<h1 align="center">👋 Hello World, I'm Harsh Padiyar</h1>
+# 👋 Hey, I'm Harsh Padiyar
 
-<table>
-  <tr>
-    <td width="75%">
-      <h2>🚀 About Me</h2>
+\<h3 align="center">Software Engineer | Python Automation | Embedded Linux & Validation\</h3>
 
-- 💻 Full Stack Developer | MERN & Python Enthusiast  
-- 🎯 Building responsive UIs, clean backend APIs & animated frontends  
-- 🤝 Open to collaborating on web apps & open-source  
-- 🌐 Portfolio: [harshpadiyar.vercel.app](https://harshpadiyar.vercel.app)  
-- 📍 Currently in 🏙️ Hyderabad, India  
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00C9A7&center=true&vCenter=true&width=650&lines=Python+Automation+Engineer;Embedded+Linux+Validation;Building+Testing+%26+Debugging+Tools;Learning+by+Building+Real+Projects](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&size=22\&duration=3000\&pause=1000\&color=00C9A7\&center=true\&vCenter=true\&width=650\&lines=Python+Automation+Engineer;Embedded+Linux+Validation;Building+Testing+%26+Debugging+Tools;Learning+by+Building+Real+Projects)" alt="Typing SVG" />
+\</p>
 
-</td>
-<td align="right">
-  <img src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif" width="260" alt="developer animation">
-</td>
-  </tr>
-</table>
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:00C9A7,100:007CF0&height=180&section=header&text=Code%20%7C%20Test%20%7C%20Debug&fontSize=35&fontColor=ffffff&animation=fadeIn&fontAlignY=35](https://capsule-render.vercel.app/api?type=waving\&color=0:00C9A7,100:007CF0\&height=180\&section=header\&text=Code%20%7C%20Test%20%7C%20Debug\&fontSize=35\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=35)" />
+\</p>
 
----
+## 🚀 About Me
 
-## ✨ Typing Animation
+- 💻 Software Engineer at **Mirafra Technologies**
+- 🐍 Working with Python, scripting, and automation
+- 🐧 Exploring Embedded Linux and system-level validation
+- 🧪 Learning automated testing using Python and pytest
+- 🔌 Hands-on experience with I2C, UART, SPI, and Raspberry Pi
+- 🛠️ Interested in debugging, hardware-software interaction, and test frameworks
+- 🌱 Continuously learning and building practical projects
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=4000&pause=1000&color=4A90E2&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Harsh+Padiyar;Full+Stack+Developer;MongoDB+%7C+Express+%7C+ReactJS+%7C+NodJS)](https://git.io/typing-svg)
+🌐 **Portfolio:** [harshpadiyar.vercel.app](https://harshpadiyar.vercel.app)
 
----
-
-## 🔗 Connect with Me
-
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harsh-padiyar-b6ba46308)
-[![Email](https://img.shields.io/badge/-Gmail-D14836?style=flat&logo=gmail&logoColor=white)](mailto:harshpadiyar10588@gmail.com)
-[![Twitter](https://img.shields.io/badge/-Twitter-1DA1F2?style=flat&logo=twitter&logoColor=white)](https://x.com/HarshPadiyar4)
-[![Instagram](https://img.shields.io/badge/-Instagram-E4405F?style=flat&logo=instagram&logoColor=white)](https://www.instagram.com/harsh_padiyar28)
+📍 **Location:** Hyderabad, India
 
 ---
 
-## 🧠 Tech Stack
+## 💼 Projects
 
-<p align="center">
-  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank">
-    <img src="https://skillicons.dev/icons?i=html" alt="HTML" />
-  </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank">
-    <img src="https://skillicons.dev/icons?i=css" alt="CSS" />
-  </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank">
-    <img src="https://skillicons.dev/icons?i=js" alt="JavaScript" />
-  </a>
-  <a href="https://react.dev/" target="_blank">
-    <img src="https://skillicons.dev/icons?i=react" alt="React" />
-  </a>
-  <a href="https://nodejs.org/" target="_blank">
-    <img src="https://skillicons.dev/icons?i=nodejs" alt="Node.js" />
-  </a>
-  <a href="https://expressjs.com/" target="_blank">
-    <img src="https://skillicons.dev/icons?i=express" alt="Express" />
-  </a>
-  <a href="https://www.mongodb.com/" target="_blank">
-    <img src="https://skillicons.dev/icons?i=mongodb" alt="MongoDB" />
-  </a>
-  <a href="https://www.mysql.com/" target="_blank">
-    <img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" />
-  </a>
-  <a href="https://www.python.org/" target="_blank">
-    <img src="https://skillicons.dev/icons?i=python" alt="Python" />
-  </a>
-  <a href="https://getbootstrap.com/" target="_blank">
-    <img src="https://skillicons.dev/icons?i=bootstrap" alt="Bootstrap" />
-  </a>
-  <a href="https://tailwindcss.com/" target="_blank">
-    <img src="https://skillicons.dev/icons?i=tailwind" alt="Tailwind CSS" />
-  </a>
-  <a href="https://git-scm.com/" target="_blank">
-    <img src="https://skillicons.dev/icons?i=git" alt="Git" />
-  </a>
-  <a href="https://github.com/" target="_blank">
-    <img src="https://skillicons.dev/icons?i=github" alt="GitHub" />
-  </a>
-</p>
+### 🐍 Log Anomaly Detection System
 
----
----
+**Python | Django | REST API**
 
-## 🏆 GitHub Trophies
+- Developed a web application for uploading and analyzing log files.
+- Detects errors, warnings, and abnormal log patterns.
+- Provides log viewing and management functionality.
+- Uses Django and REST APIs for backend operations.
 
-[![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=H4rryC0d3&theme=onedark&margin-w=10&row=2&column=4)](https://github.com/H4rryC0d3)
+### 🔌 I2C-UART Debugger
+
+**Python | Raspberry Pi | Flask | Embedded Systems**
+
+- Developed Python tools for I2C and UART communication testing.
+- Supports I2C device scanning and ACK verification.
+- Performs communication checks and troubleshooting.
+- Collects test logs and displays results through a Flask dashboard.
+
+### 🐧 Automated Embedded Linux Validation
+
+**Python | pytest | Linux | SSH | Paramiko**
+
+- Building a host-to-target validation framework for Embedded Linux.
+- Executes Linux system checks remotely using SSH and Paramiko.
+- Validates system information, GPIO, I2C, UART, and driver-related functionality.
+- Uses pytest to organize and execute validation test cases.
+- Generates test results and reports to help identify failures and unexpected behavior.
 
 ---
 
-## 🔥 GitHub Streak
+## 🧠 Technical Skills
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=H4rryC0d3&theme=radical&hide_border=true" />
-</p>
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,bash,linux,git,github,flask,django,mysql,mongodb,html,css,js,react](https://skillicons.dev/icons?i=python,bash,linux,git,github,flask,django,mysql,mongodb,html,css,js,react)" />
+\</p>
+
+### Automation & Testing
+
+- Python Scripting & Automation
+- pytest & unittest
+- Test Case Design
+- Software Validation
+- Debugging & Log Analysis
+- SSH & Paramiko
+
+### Embedded Systems
+
+- Embedded Linux
+- I2C | UART | SPI
+- Raspberry Pi
+- GPIO
+- Linux System Commands
+- Device & Driver Validation Fundamentals
+
+### Tools & Technologies
+
+- Git & GitHub
+- Flask & Django
+- Linux Terminal
+- REST APIs
+- MongoDB & MySQL
 
 ---
 
-## ✨ Fun Facts
+## 📊 GitHub Statistics
 
-- 🌐 I design in Figma and build in React  
-- 🎧 Music + Coding = 💥 Productivity  
-- ✨ Favorite stack: MERN + Tailwind + Framer Motion  
-- 🧩 I break things to learn better 💡
+\<p align="center">
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=H4rryC0d3&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=H4rryC0d3\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" height="170" />
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=H4rryC0d3&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=H4rryC0d3\&layout=compact\&theme=tokyonight\&hide_border=true)" height="170" />
+\</p>
 
----
-
-## 🌟 Quote
-
-> “Stay hungry, stay foolish.” – Steve Jobs
+\<p align="center">
+&#x20; \<img src="[https://streak-stats.demolab.com?user=H4rryC0d3&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=H4rryC0d3\&theme=tokyonight\&hide_border=true)" />
+\</p>
 
 ---
 
+## 🏆 GitHub Achievements
 
+\<p align="center">
+&#x20; \<img src="[https://github-profile-trophy.vercel.app/?username=H4rryC0d3&theme=tokyonight&no-frame=true&row=1&column=6](https://github-profile-trophy.vercel.app/?username=H4rryC0d3\&theme=tokyonight\&no-frame=true\&row=1\&column=6)" />
+\</p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tobiasmeyhoefer/tobiasmeyhoefer/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tobiasmeyhoefer/tobiasmeyhoefer/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/tobiasmeyhoefer/tobiasmeyhoefer/output/github-snake.svg" />
-</picture>
+---
 
-*Made with ❤️ by Harsh Padiyar*
+## 🤝 Connect With Me
+
+\<p align="center">   \<a href="[https://www.linkedin.com/in/harsh-padiyar-b6ba46308](https://www.linkedin.com/in/harsh-padiyar-b6ba46308)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />   \</a>   \<a href="mailto\:harshpadiyar10588\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a>   \<a href="[https://x.com/HarshPadiyar4](https://x.com/HarshPadiyar4)">     \<img src="[https://img.shields.io/badge/Twitter-Follow-000000?style=for-the-badge&logo=x](https://img.shields.io/badge/Twitter-Follow-000000?style=for-the-badge\&logo=x)" />   \</a>   \<a href="[https://www.instagram.com/harsh_padiyar28](https://www.instagram.com/harsh_padiyar28)">     \<img src="[https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge\&logo=instagram)" />   \</a> \</p>
+
+---
+
+## ⚡ Fun Facts
+
+- 💡 I enjoy solving problems through code.
+- 🐧 Exploring the world of Embedded Linux.
+- 🔍 I love debugging and understanding how systems work.
+- 🚀 Learning new technologies through hands-on projects.
+- 🧩 Every bug is an opportunity to learn something new.
+
+---
+
+## 💭 Developer Mindset
+
+> "First, solve the problem. Then, write the code."
+
+\<p align="center">
+&#x20; \<img src="[https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg)" alt="GitHub Contribution Snake" />
+\</p>
+
+\<p align="center">
+&#x20; \<b>Thanks for visiting my profile! ⭐\</b>
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:00C9A7,100:007CF0&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:00C9A7,100:007CF0\&height=100\&section=footer)" />
+\</p>
