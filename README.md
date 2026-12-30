@@ -106,9 +106,6 @@
 
 ## 🏆 GitHub Trophies
 
-
-## 🏆 GitHub Trophies
-
 [![GitHub Trophies](https://gitshine.com/trophy?username=H4rryC0d3&theme=onedark&margin-w=10&row=2&column=4)](https://github.com/H4rryC0d3)
 
 ---
